@@ -3,150 +3,194 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ur Chat — Privacy Policy / سياسة الخصوصية</title>
+  <meta name="description" content="Official Privacy Policy for Ur Chat by AlphaX Project (v1.0.9)." />
+  <title>Ur Chat — Privacy Policy | AlphaX Project</title>
   <style>
-    :root { --orange: #FF6B00; --orange-deep: #EA580C; --bg: #FFF7ED; --text: #111827; --muted: #4B5563; --border: #E5E7EB; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #F9FAFB; color: var(--text); line-height: 1.7; }
-    header { background: linear-gradient(135deg, var(--orange), #FF8A3D); color: #fff; padding: 36px 20px; text-align: center; }
-    header h1 { margin: 0 0 6px; font-size: 28px; }
-    header p { margin: 0; opacity: 0.92; font-size: 14px; }
-    .container { max-width: 820px; margin: -24px auto 48px; padding: 0 16px; }
-    .nav { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
-    .nav a, .nav button {
-      background: #fff; color: var(--orange-deep); border: 1px solid #FED7AA;
-      padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 700;
-      font-size: 13.5px; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    .nav a.active, .nav button.active { background: var(--orange-deep); color: #fff; border-color: var(--orange-deep); }
-    .card { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 22px 24px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
-    .card h2 { margin: 0 0 8px; font-size: 17px; color: var(--text); }
-    .card p, .card li { margin: 0 0 6px; color: var(--muted); font-size: 14.5px; }
-    .card ul { margin: 6px 0 0; padding-inline-start: 20px; }
-    .badge { display: inline-block; background: var(--bg); color: var(--orange-deep); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 10px; }
-    footer { text-align: center; color: #9CA3AF; font-size: 13px; padding: 12px 16px 36px; }
-    .hidden { display: none; }
+    :root { --orange:#FF6B00; --deep:#EA580C; --soft:#FFF7ED; --ink:#0F172A; --muted:#475569; --line:#E2E8F0; --bg:#F8FAFC; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+    header { background:linear-gradient(135deg,#0F172A 0%,#1E293B 45%,#EA580C 130%); color:#fff; padding:48px 20px 64px; text-align:center; }
+    .brand { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); padding:5px 14px; border-radius:999px; font-size:12.5px; font-weight:700; letter-spacing:.3px; margin-bottom:14px; }
+    header h1 { margin:0 0 8px; font-size:32px; font-weight:800; letter-spacing:-.4px; }
+    header p { margin:0; opacity:.88; font-size:14.5px; }
+    .wrap { max-width:860px; margin:-32px auto 56px; padding:0 16px; }
+    .bar { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:22px; }
+    .bar a,.bar button { background:#fff; color:var(--ink); border:1px solid var(--line); padding:9px 18px; border-radius:999px; text-decoration:none; font-weight:700; font-size:13.5px; cursor:pointer; box-shadow:0 4px 12px rgba(15,23,42,.06); transition:.18s; }
+    .bar a.active,.bar button.active { background:var(--orange); color:#fff; border-color:var(--orange); }
+    .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-bottom:18px; }
+    .pill { background:#fff; border:1px solid var(--line); border-radius:16px; padding:14px 16px; box-shadow:0 2px 8px rgba(15,23,42,.03); }
+    .pill strong { display:block; font-size:13px; color:var(--deep); margin-bottom:3px; }
+    .pill span { font-size:12.5px; color:var(--muted); }
+    .card { background:#fff; border:1px solid var(--line); border-radius:20px; padding:24px 26px; margin-bottom:14px; box-shadow:0 2px 10px rgba(15,23,42,.03); }
+    .card h2 { margin:0 0 10px; font-size:17.5px; font-weight:800; color:var(--ink); }
+    .card p,.card li { margin:0 0 6px; color:var(--muted); font-size:14.5px; }
+    .card ul { margin:6px 0 0; padding-inline-start:20px; }
+    .note { background:var(--soft); border:1px solid #FED7AA; border-radius:12px; padding:12px 14px; margin-top:12px; font-size:13.5px; color:#9A3412; font-weight:600; }
+    .contact { background:linear-gradient(135deg,#0F172A,#1E293B); color:#fff; border-radius:20px; padding:26px; text-align:center; margin-top:18px; }
+    .contact a { color:#FDBA74; font-weight:700; text-decoration:none; }
+    footer { text-align:center; color:#64748B; font-size:13px; padding:8px 16px 36px; }
+    .hidden { display:none; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Ur Chat</h1>
-    <p id="subtitle">سياسة الخصوصية • آخر تحديث: ديسمبر 2026 • الإصدار 0.5.0</p>
+    <div class="brand">AlphaX Project • Official Legal Center</div>
+    <h1 id="title">Ur Chat — سياسة الخصوصية</h1>
+    <p id="subtitle">سارية المفعول: ديسمبر 2026 • الإصدار 1.0.9</p>
   </header>
 
-  <main class="container">
-    <div class="nav">
+  <main class="wrap">
+    <nav class="bar">
       <a href="./index.html" class="active">Privacy Policy / الخصوصية</a>
-      <a href="./terms.html">Terms of Use / الشروط</a>
+      <a href="./terms.html">Terms of Service / الشروط</a>
       <button id="btnAr" class="active" onclick="setLang('ar')">العربية</button>
       <button id="btnEn" onclick="setLang('en')">English</button>
-    </div>
+    </nav>
 
     <div id="contentAr">
+      <div class="summary">
+        <div class="pill"><strong>تشفير E2EE</strong><span>محادثات خاصة مشفّرة بالكامل</span></div>
+        <div class="pill"><strong>بدون بيع بيانات</strong><span>لا إعلانات ولا شبكات تتبّع</span></div>
+        <div class="pill"><strong>حذف ذاتي</strong><span>تحكّم كامل من داخل التطبيق</span></div>
+        <div class="pill"><strong>أذونات دنيا</strong><span>نطلب الضروري فقط عند الاستخدام</span></div>
+      </div>
+
+      <section class="card"><h2>1. المقدمة ونطاق التطبيق</h2><p>تلتزم <strong>AlphaX Project</strong> («نحن») بحماية خصوصيتك وأمان بياناتك الشخصية عند استخدام تطبيق <strong>Ur Chat</strong> («الخدمة»). توضّح هذه السياسة بشفافية البيانات التي نعالجها، والأذونات التي يطلبها التطبيق، وآليات الحماية والتشفير، وحقوقك الكاملة في التحكم ببياناتك أو حذفها.</p></section>
+
       <section class="card">
-        <span class="badge">تطبيق Ur Chat</span>
-        <h2>1. البيانات التي نجمعها</h2>
-        <p>عند إنشاء حساب في Ur Chat نجمع فقط المعلومات الأساسية اللازمة لتشغيل الخدمة: الاسم، اسم المستخدم، البريد الإلكتروني، الصورة الشخصية (اختياري)، وحالة التواجد والرسائل والقصص التي تختار مشاركتها.</p>
-      </section>
-      <section class="card">
-        <h2>2. تفاصيل الأذونات المستخدمة ولماذا نطلبها</h2>
+        <h2>2. البيانات التي نعالجها والحد الأدنى منها</h2>
         <ul>
-          <li><strong>الكاميرا (CAMERA):</strong> لالتقاط الصور للقصص، تحديث الصورة الشخصية، وإجراء مكالمات الفيديو.</li>
+          <li><strong>بيانات الحساب:</strong> الاسم المعروض، اسم المستخدم الفريد، البريد الإلكتروني، والصورة الشخصية (اختيارية).</li>
+          <li><strong>محتوى التواصل:</strong> الرسائل الخاصة (المشفّرة من طرف إلى طرف)، رسائل الغرف العامة، القصص، والوسائط التي تختار مشاركتها.</li>
+          <li><strong>المؤشرات الفنية والأمان:</strong> رمز إشعارات الجهاز (FCM) لإيصال التنبيهات، وسجلات البلاغات والحظر لحماية المجتمع.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. تفصيل الأذونات المستخدمة بدقة</h2>
+        <ul>
+          <li><strong>الكاميرا (CAMERA):</strong> لالتقاط صور القصص، تحديث الصورة الشخصية، وإجراء مكالمات الفيديو.</li>
           <li><strong>الميكروفون (RECORD_AUDIO):</strong> لتسجيل الرسائل الصوتية وإجراء مكالمات الصوت والفيديو.</li>
-          <li><strong>الصور والوسائط:</strong> لاختيار صور أو مقاطع فيديو من المعرض لإرسالها في المحادثات أو القصص.</li>
-          <li><strong>الموقع الجغرافي (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> يُستخدم فقط عند تفعيل ميزة الاستكشاف القريب والخريطة لعرض المسافة التقريبية دون كشف موقعك الدقيق، ويمكنك إخفاء موقعك من إعدادات الخصوصية في أي وقت.</li>
-          <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإرسال تنبيهات الرسائل الجديدة، المكالمات الواردة، والردود.</li>
-          <li><strong>البصمة / المصادقة البيومترية (USE_BIOMETRIC):</strong> اختيارية لقفل التطبيق محلياً فقط؛ لا نجمع ولا نرسل أي بيانات بصمة إلى خوادمنا.</li>
-          <li><strong>الإنترنت وحالة الشبكة (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> لتأمين الاتصال بالخوادم والمكالمات.</li>
+          <li><strong>الصور والوسائط:</strong> لاختيار الصور أو المقاطع من المعرض ومشاركتها في المحادثات أو القصص.</li>
+          <li><strong>الموقع الجغرافي التقريبي (ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION):</strong> اختياري تماماً ويُستخدم فقط عند تفعيل ميزة الاستكشاف القريب والخريطة لعرض مسافات تقريبية دون كشف موقعك الدقيق، مع خيار الإخفاء الكامل من إعدادات الخصوصية.</li>
+          <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإيصال تنبيهات الرسائل الجديدة والمكالمات الواردة.</li>
+          <li><strong>المصادقة البيومترية (USE_BIOMETRIC):</strong> اختيارية لقفل التطبيق محلياً فقط؛ لا نجمع ولا نرسل أي بيانات بصمة لخوادمنا.</li>
+          <li><strong>الشبكة (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> لتأمين الاتصال بالخدمة.</li>
         </ul>
-        <p style="margin-top:8px;"><strong>لا يطلب التطبيق</strong> أذونات البلوتوث، مشاركة الشاشة، حالة الهاتف، إعفاء البطارية، أو تثبيت التطبيقات الأخرى.</p>
+        <div class="note">لا يطلب Ur Chat أذونات البلوتوث، أو مشاركة الشاشة، أو حالة الهاتف، أو إعفاء البطارية، أو تثبيت تطبيقات من مصادر خارجية.</div>
       </section>
+
       <section class="card">
-        <h2>3. التشفير وحماية البيانات</h2>
-        <p>الرسائل الخاصة محمية بتشفير من طرف إلى طرف (E2EE) باستخدام خوارزميات قياسية حديثة (X25519 وAES-256-GCM)، وتُحفظ مفاتيحك الخاصة محلياً داخل مخزن الأمان في جهازك (Android Keystore). نحن لا نبيع بياناتك الشخصية ولا نشاركها لأغراض إعلانية مع أي طرف ثالث.</p>
-      </section>
-      <section class="card">
-        <h2>4. الخدمات الخارجية</h2>
+        <h2>4. التشفير من طرف إلى طرف وأمان المعلومات</h2>
         <ul>
-          <li><strong>Supabase:</strong> للمصادقة، تخزين الملفات، وقاعدة البيانات.</li>
-          <li><strong>Firebase Cloud Messaging:</strong> لإيصال الإشعارات الفورية.</li>
-          <li><strong>Agora:</strong> لتشغيل مكالمات الصوت والفيديو.</li>
+          <li>تُحمى المحادثات الخاصة بتشفير من طرف إلى طرف (E2EE) وفق معايير <strong>X25519</strong> و<strong>AES-256-GCM</strong>، وتُحفظ المفاتيح الخاصة محلياً داخل المخزن الآمن في جهازك (Android Keystore).</li>
+          <li>تُنقل جميع البيانات عبر اتصالات مشفّرة بالكامل (HTTPS / TLS).</li>
+          <li>نحن لا نبيع بياناتك الشخصية ولا نشاركها مع أي شبكات إعلانية أو جهات تتبّع.</li>
         </ul>
       </section>
+
       <section class="card">
-        <h2>5. الاحتفاظ بالبيانات وحذف الحساب</h2>
-        <p>نحتفظ ببيانات حسابك طالما كان الحساب نشطاً. يمكنك تعديل بياناتك، التحكم بخصوصيتك، تجميد حسابك، أو طلب حذفه نهائياً في أي وقت مباشرةً من داخل <strong>الإعدادات → الحساب → حذف الحساب</strong>. يتم إخفاء الملف فوراً وحذف البيانات نهائياً بعد 30 يوماً (ويمكن التراجع خلال هذه الفترة بتسجيل الدخول).</p>
+        <h2>5. مزوّدو البنية التحتية الموثوقون</h2>
+        <ul>
+          <li><strong>Supabase:</strong> للمصادقة، قاعدة البيانات، وتخزين الوسائط.</li>
+          <li><strong>Firebase Cloud Messaging (Google):</strong> لتوصيل الإشعارات الفورية.</li>
+          <li><strong>Agora:</strong> لتشغيل مكالمات الصوت والفيديو الفورية.</li>
+        </ul>
       </section>
+
       <section class="card">
-        <h2>6. خصوصية القُصّر</h2>
-        <p>تطبيق Ur Chat غير مخصص للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي بيانات شخصية من الأطفال دون هذا السن. إذا علمنا بوجود حساب لطفل، فسنعمل على إزالته فوراً.</p>
+        <h2>6. الاحتفاظ بالبيانات وحقوق المستخدم والحذف</h2>
+        <p>نحتفظ ببياناتك فقط طوال فترة نشاط حسابك. وفق مبادئ الخصوصية العالمية (بما فيها GDPR)، يمكنك تعديل بياناتك أو تجميد حسابك أو حذفه نهائياً في أي وقت من داخل التطبيق عبر <strong>الإعدادات ← الحساب ← حذف الحساب</strong>. يُخفى ملفك فوراً وتُحذف جميع البيانات نهائياً بعد 30 يوماً (يمكن التراجع خلال المهلة بتسجيل الدخول).</p>
       </section>
-      <section class="card">
-        <h2>7. تحديثات السياسة والتواصل</h2>
-        <p>قد نحدّث سياسة الخصوصية هذه عند إضافة ميزات جديدة أو لتلبية متطلبات المتاجر والقوانين. لأي سؤال حول خصوصيتك أو بياناتك، يمكنك مراسلتنا عبر قسم الدعم داخل التطبيق أو البريد الإلكتروني: <a href="mailto:joshken900@gmail.com">joshken900@gmail.com</a>.</p>
-      </section>
+
+      <section class="card"><h2>7. خصوصية القُصّر وحماية الأطفال</h2><p>تطبيق Ur Chat غير مخصّص للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي بيانات شخصية من الأطفال دون هذا السن. إذا تم إبلاغنا بوجود حساب مخالف، سنتخذ إجراءً فورياً لإزالته.</p></section>
+
+      <div class="contact">
+        <strong>التواصل الرسمي لطلبات الخصوصية والبيانات</strong><br />
+        AlphaX Project • <a href="mailto:urchat26@gmail.com">urchat26@gmail.com</a>
+      </div>
     </div>
 
     <div id="contentEn" class="hidden" dir="ltr">
+      <div class="summary">
+        <div class="pill"><strong>E2EE Messaging</strong><span>Private chats encrypted end-to-end</span></div>
+        <div class="pill"><strong>No Data Selling</strong><span>No ad networks or trackers</span></div>
+        <div class="pill"><strong>Self-Serve Deletion</strong><span>Delete your account in-app anytime</span></div>
+        <div class="pill"><strong>Minimal Permissions</strong><span>Only requested when needed</span></div>
+      </div>
+
+      <section class="card"><h2>1. Overview &amp; Scope</h2><p><strong>AlphaX Project</strong> ("we", "our", "us") is committed to protecting your privacy and personal data when using <strong>Ur Chat</strong> (the "Service"). This Privacy Policy transparently describes what information we process, why device permissions are requested, how data is secured, and how you can exercise full control over your account.</p></section>
+
       <section class="card">
-        <span class="badge">Ur Chat App</span>
-        <h2>1. Information We Collect</h2>
-        <p>When you create an Ur Chat account, we collect only the essential information needed to provide the service: display name, username, email address, optional profile photo, presence status, and the messages or stories you choose to share.</p>
-      </section>
-      <section class="card">
-        <h2>2. Permissions We Request &amp; Why</h2>
+        <h2>2. Information We Collect (Data Minimization)</h2>
         <ul>
-          <li><strong>Camera (CAMERA):</strong> To capture photos for stories, update your profile photo, and place video calls.</li>
+          <li><strong>Account Information:</strong> Display name, unique username, email address, and optional profile photo.</li>
+          <li><strong>Communications Content:</strong> End-to-end encrypted direct messages, public room messages, stories, and media you choose to share.</li>
+          <li><strong>Technical &amp; Safety Signals:</strong> Push notification token (FCM) for message/call delivery, and report/block records used solely for community safety.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Permissions Breakdown &amp; Purpose</h2>
+        <ul>
+          <li><strong>Camera (CAMERA):</strong> To capture photos for stories, update your avatar, and place video calls.</li>
           <li><strong>Microphone (RECORD_AUDIO):</strong> To record voice notes and participate in voice and video calls.</li>
           <li><strong>Photos &amp; Media:</strong> To select images or videos from your gallery to share in chats or stories.</li>
-          <li><strong>Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> Used only for optional Nearby discovery and the live map using privacy-fuzzed approximate coordinates. You can hide your location anytime in Privacy Settings.</li>
+          <li><strong>Approximate Location (ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION):</strong> Completely optional; used only for Nearby discovery and the live map with privacy-fuzzed coordinates. You can hide your location anytime in Privacy Settings.</li>
           <li><strong>Notifications (POST_NOTIFICATIONS):</strong> To alert you about new messages, incoming calls, and replies.</li>
-          <li><strong>Biometrics (USE_BIOMETRIC):</strong> Optional local app lock only; biometric data never leaves your device.</li>
-          <li><strong>Network (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> Required to connect to messaging and calling services.</li>
+          <li><strong>Biometrics (USE_BIOMETRIC):</strong> Optional local app lock only; biometric templates never leave your device.</li>
+          <li><strong>Network Access (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> Required to connect securely to messaging and calling services.</li>
         </ul>
-        <p style="margin-top:8px;">Ur Chat does <strong>NOT</strong> request Bluetooth, screen capture, phone state, battery optimization exemption, or unknown-app installation permissions.</p>
+        <div class="note">Ur Chat does NOT request Bluetooth, screen capture, phone state, battery optimization exemption, or unknown-app installation permissions.</div>
       </section>
+
       <section class="card">
-        <h2>3. Encryption &amp; Data Security</h2>
-        <p>Direct messages are protected with end-to-end encryption (E2EE) using modern industry standards (X25519 and AES-256-GCM). Your private identity keys stay locally inside your device's hardware-backed keystore (Android Keystore). We never sell your personal data or share it with third-party advertisers.</p>
-      </section>
-      <section class="card">
-        <h2>4. Third-Party Service Providers</h2>
+        <h2>4. Encryption &amp; Data Security</h2>
         <ul>
-          <li><strong>Supabase:</strong> Authentication, database, and media storage.</li>
-          <li><strong>Firebase Cloud Messaging:</strong> Push notification delivery.</li>
-          <li><strong>Agora:</strong> Real-time voice and video calling.</li>
+          <li>Direct messages are protected with end-to-end encryption (E2EE) using <strong>X25519</strong> and <strong>AES-256-GCM</strong>. Private identity keys stay locally inside your device's hardware-backed keystore (Android Keystore).</li>
+          <li>All data in transit is encrypted via HTTPS / TLS.</li>
+          <li>We never sell, rent, or share your personal data with advertisers or data brokers.</li>
         </ul>
       </section>
+
       <section class="card">
-        <h2>5. Data Retention &amp; Account Deletion</h2>
-        <p>We retain your account data while your account remains active. You may edit your profile, adjust privacy settings, freeze, or permanently delete your account at any time directly inside <strong>Settings → Account → Delete Account</strong>. Your profile is hidden immediately and permanently deleted after 30 days (sign back in within 30 days to cancel).</p>
+        <h2>5. Trusted Infrastructure Providers</h2>
+        <ul>
+          <li><strong>Supabase:</strong> Authentication, database, and encrypted media storage.</li>
+          <li><strong>Firebase Cloud Messaging (Google):</strong> Real-time push notification delivery.</li>
+          <li><strong>Agora:</strong> Low-latency voice and video calling.</li>
+        </ul>
       </section>
+
       <section class="card">
-        <h2>6. Children's Privacy</h2>
-        <p>Ur Chat is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13, and we will promptly remove any such account upon notice.</p>
+        <h2>6. Data Retention, User Rights &amp; Account Deletion</h2>
+        <p>We retain your account data only while your account remains active. In alignment with global privacy standards (including GDPR), you may update your profile, freeze, or permanently delete your account anytime directly via <strong>Settings → Account → Delete Account</strong>. Upon request, your profile is hidden immediately and permanently erased after 30 days (sign back in within 30 days to cancel).</p>
       </section>
-      <section class="card">
-        <h2>7. Policy Updates &amp; Contact</h2>
-        <p>We may update this Privacy Policy as features evolve or to satisfy legal and app store requirements. For any privacy questions or data requests, contact us through in-app Support or email <a href="mailto:joshken900@gmail.com">joshken900@gmail.com</a>.</p>
-      </section>
+
+      <section class="card"><h2>7. Children's Privacy</h2><p>Ur Chat is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13 and will promptly remove any such account upon notification.</p></section>
+
+      <div class="contact">
+        <strong>Official Privacy &amp; Data Requests</strong><br />
+        AlphaX Project • <a href="mailto:urchat26@gmail.com">urchat26@gmail.com</a>
+      </div>
     </div>
   </main>
 
-  <footer>© 2026 Ur Chat. All rights reserved.</footer>
+  <footer>© 2026 AlphaX Project. All rights reserved. • Ur Chat v1.0.9</footer>
 
   <script>
     function setLang(lang) {
-      const isAr = lang === 'ar';
-      document.documentElement.lang = isAr ? 'ar' : 'en';
-      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
-      document.getElementById('contentAr').classList.toggle('hidden', !isAr);
-      document.getElementById('contentEn').classList.toggle('hidden', isAr);
-      document.getElementById('btnAr').classList.toggle('active', isAr);
-      document.getElementById('btnEn').classList.toggle('active', !isAr);
-      document.getElementById('subtitle').textContent = isAr
-        ? 'سياسة الخصوصية • آخر تحديث: ديسمبر 2026 • الإصدار 0.5.0'
-        : 'Privacy Policy • Last updated: December 2026 • Version 0.5.0';
+      const ar = lang === 'ar';
+      document.documentElement.lang = ar ? 'ar' : 'en';
+      document.documentElement.dir = ar ? 'rtl' : 'ltr';
+      document.getElementById('contentAr').classList.toggle('hidden', !ar);
+      document.getElementById('contentEn').classList.toggle('hidden', ar);
+      document.getElementById('btnAr').classList.toggle('active', ar);
+      document.getElementById('btnEn').classList.toggle('active', !ar);
+      document.getElementById('title').textContent = ar ? 'Ur Chat — سياسة الخصوصية' : 'Ur Chat — Privacy Policy';
+      document.getElementById('subtitle').textContent = ar
+        ? 'سارية المفعول: ديسمبر 2026 • الإصدار 1.0.9'
+        : 'Effective: December 2026 • Version 1.0.9';
     }
   </script>
 </body>
