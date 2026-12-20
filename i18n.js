@@ -24,8 +24,8 @@ const LEGAL_I18N = {
       ['3. الموقع الجغرافي (ما يُرسل وما يراه الآخرون)', 'الوصول إلى الموقع اختياري تماماً ولا يُفعَّل إلا عند منح الإذن واستخدام الاستكشاف القريب أو الخريطة أو مشاركة الموقع:', ['<strong>الأذونات:</strong> <code>ACCESS_FINE_LOCATION</code> و<code>ACCESS_COARSE_LOCATION</code>.', '<strong>ما يُرسل إلى الخادم:</strong> إحداثيات موقعك عند تفعيل الميزة لحساب المسافة وترتيب المستخدمين القريبين.', '<strong>ما يراه الآخرون:</strong> مسافة تقريبية ودبوساً مموّهاً على الخريطة (بإزاحة تقارب 220 متراً) — لا يُكشف عنوانك الدقيق أو إحداثياتك الخام، ويمكنك إخفاء موقعك فوراً من إعدادات الخصوصية.']],
       ['4. أذونات الجهاز وتحديث الإصدار 1.0.9', 'يطلب Ur Chat الأذونات الضرورية فقط عند استخدام الميزة المرتبطة بها:', ['<strong>الكاميرا (CAMERA):</strong> لمكالمات الفيديو، القصص، وتحديث الصورة الشخصية.', '<strong>الميكروفون (RECORD_AUDIO):</strong> للرسائل الصوتية ومكالمات الصوت والفيديو.', '<strong>الصور والوسائط:</strong> لاختيار الصور ومقاطع الفيديو ومشاركتها.', '<strong>الإشعارات (POST_NOTIFICATIONS):</strong> لتنبيهات الرسائل الجديدة والمكالمات الواردة.', '<strong>البصمة (USE_BIOMETRIC):</strong> اختيارية لقفل التطبيق محلياً فقط؛ لا تغادر بيانات البصمة جهازك.', '<strong>الشبكة:</strong> لتشغيل الاتصال بالخدمة بأمان.'], 'ملاحظة: بدءاً من الإصدار <strong>1.0.9</strong>، أُزيلت أذونات البلوتوث وحالة الهاتف ومشاركة الشاشة وإعفاء البطارية وتثبيت التطبيقات من مصادر خارجية من ملف التطبيق النهائي. قد تكون إصدارات أقدم قد احتوت على بعضها كإعدادات افتراضية لمكتبات مدمجة.'],
       ['5. التشفير وأمان البيانات', 'نحمي بياناتك وفق معايير أمان حديثة:', ['الرسائل الخاصة محمية بتشفير من طرف إلى طرف (E2EE) باستخدام <strong>X25519</strong> و<strong>AES-256-GCM</strong>، والمفاتيح الخاصة محفوظة محلياً داخل Android Keystore — <strong>ولا يمكن لـ AlphaX Project فك تشفيرها أو قراءتها</strong>.', 'جميع الاتصالات مشفّرة عبر HTTPS / TLS فقط.', 'نحن لا نبيع بياناتك الشخصية ولا نشاركها مع أي شبكات إعلانية أو جهات تتبّع.']],
-      ['6. مزوّدو الخدمة والغرض الدقيق من كل SDK', 'نستخدم مزوّدي بنية تحتية موثوقين لتشغيل الميزات الأساسية فقط:', ['<strong>Supabase:</strong> المصادقة، قاعدة البيانات، تخزين الوسائط، الغرف، وحالة الهدايا ومزايا الحساب.', '<strong>Firebase Cloud Messaging (Google):</strong> إيصال الإشعارات الفورية للرسائل والمكالمات.', '<strong>Agora:</strong> تشغيل مكالمات الصوت والفيديو الفورية فقط أثناء الاتصال.', '<strong>خدمة البحث عن GIF:</strong> جلب الصور المتحركة عند استخدامك لأيقونة GIF داخل المحادثة.', '<strong>المساعد الذكي (Ur AI):</strong> يعالج فقط الرسائل التي ترسلها مباشرةً إلى المساعد، ولا يصل أبداً إلى رسائلك الخاصة المشفّرة (E2EE).']],
-      ['7. الاحتفاظ بالبيانات وحذف الحساب والنسخ الاحتياطية', 'يمكنك حذف حسابك في أي وقت من داخل التطبيق أو عبر صفحة <a href="./delete-account.html">حذف الحساب</a>:', ['<strong>خلال 30 يوماً (قابل للاسترجاع):</strong> يُسجَّل خروجك فوراً ويُخفى ملفك عن الآخرين (يظهر كـ «مستخدم غير متاح») ويُزال من الخريطة والاستكشاف. تبقى البيانات محفوظة مؤقتاً فقط لإلغاء الحذف بتسجيل الدخول مجدداً.', '<strong>بعد 30 يوماً (حذف نهائي):</strong> يُحذف ملفك وبيانات الدخول والوسائط والقصص والإعدادات نهائياً من الأنظمة النشطة ولا يمكن استرجاعها.', '<strong>النسخ الاحتياطية وسجلات الأمان:</strong> تنتهي صلاحية النسخ الاحتياطية الآلية تلقائياً خلال <strong>30 إلى 90 يوماً</strong> كحد أقصى. لا يمكن فك تشفير الرسائل المشفّرة (E2EE) من طرفنا حتى داخل النسخ الاحتياطية.']],
+      ['6. مزوّدو الخدمة والغرض الدقيق من كل SDK', 'نستخدم مزوّدي بنية تحتية موثوقين لتشغيل الميزات الأساسية فقط:', ['<strong>Supabase:</strong> المصادقة، قاعدة البيانات، تخزين الوسائط، الغرف، وحالة الهدايا ومزايا الحساب (ولا يعالج بيانات البطاقات البنكية مطلقاً؛ أي فواتير مستقبلية تتم عبر أنظمة المتجر المعتمدة مثل Google Play / App Store).', '<strong>Firebase Cloud Messaging (Google):</strong> إيصال الإشعارات الفورية للرسائل والمكالمات.', '<strong>Agora:</strong> تشغيل مكالمات الصوت والفيديو الفورية فقط أثناء الاتصال.', '<strong>GIPHY (عبر بروكسي التطبيق الآمن):</strong> جلب الصور المتحركة عند استخدامك لأيقونة GIF داخل المحادثة.', '<strong>المساعد الذكي (Ur AI):</strong> يعالج فقط الرسائل التي ترسلها مباشرةً إلى المساعد، ولا يصل أبداً إلى رسائلك الخاصة المشفّرة (E2EE).']],
+      ['7. الاحتفاظ بالبيانات وحذف الحساب والنسخ الاحتياطية', 'يمكنك حذف حسابك في أي وقت من داخل التطبيق أو عبر صفحة <a href="./delete-account.html">حذف الحساب</a>:', ['<strong>خلال 30 يوماً (قابل للاسترجاع):</strong> يُسجَّل خروجك فوراً ويُخفى ملفك عن الآخرين (يظهر كـ «مستخدم غير متاح») ويُزال من الخريطة والاستكشاف. تبقى البيانات محفوظة مؤقتاً فقط لإلغاء الحذف بتسجيل الدخول مجدداً.', '<strong>بعد 30 يوماً (حذف نهائي):</strong> يُحذف ملفك وبيانات الدخول والوسائط والقصص والإعدادات نهائياً من الأنظمة النشطة ولا يمكن استرجاعها.', '<strong>النسخ الاحتياطية الآلية:</strong> تنتهي صلاحيتها وتُحذف تلقائياً خلال <strong>30 إلى 90 يوماً</strong> كحد أقصى. لا يمكن فك تشفير الرسائل المشفّرة (E2EE) من طرفنا حتى داخل النسخ الاحتياطية.', '<strong>سجلات الأمان ومنع الاحتيال:</strong> قد يُحتفظ بشكل منفصل بحد أدنى من السجلات غير القابلة للتعريف الشخصي فقط للمدة التي تلزم بها القوانين أو حماية المجتمع ومنع التحايل على الحظر.']],
       ['8. خصوصية القُصّر والتحديثات', 'تطبيق Ur Chat غير مخصّص للأطفال دون سن 13 عاماً، ولا نجمع عن قصد بيانات شخصية منهم. قد نحدّث هذه السياسة دورياً مع توحيد تاريخ السريان ورقم الإصدار في جميع الصفحات واللغات.'],
     ],
     terms: [
@@ -69,8 +69,8 @@ const LEGAL_I18N = {
       ['3. Location Data (What Is Sent & What Others See)', 'Location access is entirely optional and active only when you enable Nearby discovery, the live map, or chat location sharing:', ['<strong>Permissions:</strong> <code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code>.', '<strong>Sent to our servers:</strong> Your coordinates when you enable these features to calculate distance and display nearby users.', '<strong>Visible to others:</strong> Only an approximate distance and a privacy-fuzzed map pin (~220m offset) — never your exact address or raw GPS coordinates. Hide anytime in Privacy Settings.']],
       ['4. Device Permissions & Version 1.0.9 Update', 'Ur Chat requests permissions strictly when you use the related feature:', ['<strong>Camera (CAMERA):</strong> Video calls, stories, and avatar updates.', '<strong>Microphone (RECORD_AUDIO):</strong> Voice notes and voice/video calls.', '<strong>Photos & Media:</strong> Gallery selection for chats and stories.', '<strong>Notifications (POST_NOTIFICATIONS):</strong> New messages and incoming call alerts.', '<strong>Biometrics (USE_BIOMETRIC):</strong> Optional local app lock only; never leaves your device.', '<strong>Network:</strong> Secure connection to the Service.'], 'Version notice: Starting in <strong>1.0.9</strong>, Bluetooth, Phone State, Screen Capture, Battery Optimization Exemption, and Unknown-App Install permissions were explicitly removed from the manifest. Earlier pre-1.0.9 builds may have included some via bundled SDK defaults.'],
       ['5. Encryption & Data Security', 'We protect your data using modern security standards:', ['Direct messages use E2EE (<strong>X25519</strong> + <strong>AES-256-GCM</strong>) with private keys stored in Android Keystore — <strong>AlphaX Project cannot decrypt or read them</strong>.', 'All traffic uses HTTPS / TLS only.', 'We never sell, rent, or share personal data with advertisers or data brokers.']],
-      ['6. Service Providers & Exact SDK Purpose', 'Core service providers used strictly to deliver functionality:', ['<strong>Supabase:</strong> Authentication, database, media storage, live rooms, and gift/VIP state.', '<strong>Firebase Cloud Messaging (Google):</strong> Push notification delivery for messages and calls.', '<strong>Agora:</strong> Real-time voice and video calling solely during active calls.', '<strong>GIF Search Service:</strong> Fetching GIFs only when you tap the GIF picker in chat.', '<strong>AI Assistant (Ur AI):</strong> Processes only messages sent directly to the assistant; it never accesses your E2EE direct messages.']],
-      ['7. Data Retention, Backups & Account Deletion', 'Delete your account anytime in-app or via our <a href="./delete-account.html">Account Deletion page</a>:', ['<strong>30-day grace period (recoverable):</strong> You are signed out immediately, your profile is hidden ("User Unavailable"), and removed from Nearby and the map. Data is temporarily kept solely so you can cancel by signing back in.', '<strong>After 30 days (permanent deletion):</strong> Your profile, credentials, stored media, avatar, stories, and settings are permanently erased from active systems and cannot be recovered.', '<strong>Backups & security logs:</strong> Automated backups expire automatically within <strong>30 to 90 days</strong>. E2EE direct messages remain undecryptable by us even inside backups.']],
+      ['6. Service Providers & Exact SDK Purpose', 'Core service providers used strictly to deliver functionality:', ['<strong>Supabase:</strong> Authentication, database, media storage, live rooms, and gift/VIP state (never processes bank card details; any store-billed purchases are handled separately by Google Play / App Store).', '<strong>Firebase Cloud Messaging (Google):</strong> Push notification delivery for messages and calls.', '<strong>Agora:</strong> Real-time voice and video calling solely during active calls.', '<strong>GIPHY (via our secure app proxy):</strong> Fetching GIFs only when you tap the GIF picker in chat.', '<strong>AI Assistant (Ur AI):</strong> Processes only messages sent directly to the assistant; it never accesses your E2EE direct messages.']],
+      ['7. Data Retention, Backups & Account Deletion', 'Delete your account anytime in-app or via our <a href="./delete-account.html">Account Deletion page</a>:', ['<strong>30-day grace period (recoverable):</strong> You are signed out immediately, your profile is hidden ("User Unavailable"), and removed from Nearby and the map. Data is temporarily kept solely so you can cancel by signing back in.', '<strong>After 30 days (permanent deletion):</strong> Your profile, credentials, stored media, avatar, stories, and settings are permanently erased from active systems and cannot be recovered.', '<strong>Automated backups:</strong> Expire and rotate out automatically within <strong>30 to 90 days</strong>. E2EE direct messages remain undecryptable by us even inside backups.', '<strong>Security & anti-fraud records:</strong> Minimal non-identifying records may be retained separately only for as long as required by law or platform safety obligations.']],
       ['8. Children’s Privacy & Updates', 'Ur Chat is not directed to children under 13, and we do not knowingly collect personal data from them. Effective dates and version numbers are kept consistent across all languages and pages.'],
     ],
     terms: [
@@ -95,7 +95,7 @@ const LEGAL_I18N = {
     navTerms: 'Kullanım Koşulları',
     pTitle: 'Ur Chat — Gizlilik Politikası',
     tTitle: 'Ur Chat — Kullanım Koşulları',
-    sub: 'Yürürlük: Aralık 2026 • Sürüm 1.0.9',
+    sub: 'Yürürlük: 20 Aralık 2026 • Sürüm 1.0.9',
     pContact: 'Resmi Gizlilik ve Veri Talepleri',
     tContact: 'Resmi Destek ve Yasal Sorular',
     pills: [
@@ -131,7 +131,7 @@ const LEGAL_I18N = {
     navTerms: 'مەرجەکانی بەکارهێنان',
     pTitle: 'Ur Chat — سیاسەتی تایبەتمەندی',
     tTitle: 'Ur Chat — مەرجەکانی بەکارهێنان',
-    sub: 'بەرواری کاریپێکردن: کانوونی یەکەم 2026 • وەشانی 1.0.9',
+    sub: 'بەرواری کاریپێکردن: 20 کانوونی یەکەم 2026 • وەشانی 1.0.9',
     pContact: 'پەیوەندی فەرمی بۆ تایبەتمەندی و داتا',
     tContact: 'پەیوەندی فەرمی بۆ پشتگیری و یاسا',
     pills: [
@@ -167,7 +167,7 @@ const LEGAL_I18N = {
     navTerms: 'شرایط استفاده',
     pTitle: 'Ur Chat — سیاست حفظ حریم خصوصی',
     tTitle: 'Ur Chat — شرایط استفاده',
-    sub: 'تاریخ اجرا: دسامبر 2026 • نسخه 1.0.9',
+    sub: 'تاریخ اجرا: 20 دسامبر 2026 • نسخه 1.0.9',
     pContact: 'تماس رسمی برای درخواست‌های حریم خصوصی',
     tContact: 'تماس رسمی پشتیبانی و امور حقوقی',
     pills: [
@@ -203,7 +203,7 @@ const LEGAL_I18N = {
     navTerms: 'Conditions',
     pTitle: 'Ur Chat — Politique de confidentialité',
     tTitle: 'Ur Chat — Conditions d’utilisation',
-    sub: 'En vigueur : décembre 2026 • Version 1.0.9',
+    sub: 'En vigueur : 20 décembre 2026 • Version 1.0.9',
     pContact: 'Contact officiel confidentialité et données',
     tContact: 'Support officiel et questions juridiques',
     pills: [
@@ -239,7 +239,7 @@ const LEGAL_I18N = {
     navTerms: 'Nutzungsbedingungen',
     pTitle: 'Ur Chat — Datenschutzrichtlinie',
     tTitle: 'Ur Chat — Nutzungsbedingungen',
-    sub: 'Gültig ab: Dezember 2026 • Version 1.0.9',
+    sub: 'Gültig ab: 20. Dezember 2026 • Version 1.0.9',
     pContact: 'Offizielle Datenschutzanfragen',
     tContact: 'Offizieller Support & Rechtliches',
     pills: [
@@ -275,7 +275,7 @@ const LEGAL_I18N = {
     navTerms: 'Términos de uso',
     pTitle: 'Ur Chat — Política de privacidad',
     tTitle: 'Ur Chat — Términos de uso',
-    sub: 'Vigente: diciembre 2026 • Versión 1.0.9',
+    sub: 'Vigente: 20 de diciembre de 2026 • Versión 1.0.9',
     pContact: 'Solicitudes oficiales de privacidad',
     tContact: 'Soporte oficial y consultas legales',
     pills: [
@@ -311,7 +311,7 @@ const LEGAL_I18N = {
     navTerms: 'Условия',
     pTitle: 'Ur Chat — Политика конфиденциальности',
     tTitle: 'Ur Chat — Условия использования',
-    sub: 'Действует с: декабрь 2026 • Версия 1.0.9',
+    sub: 'Действует с: 20 декабря 2026 • Версия 1.0.9',
     pContact: 'Официальные запросы по данным',
     tContact: 'Официальная поддержка и правовые вопросы',
     pills: [
