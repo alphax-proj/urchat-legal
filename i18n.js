@@ -3,11 +3,15 @@ const LEGAL_I18N = {
     dir: 'rtl',
     navPrivacy: 'سياسة الخصوصية',
     navTerms: 'شروط الاستخدام',
+    navDelete: 'حذف الحساب',
     pTitle: 'Ur Chat — سياسة الخصوصية',
     tTitle: 'Ur Chat — شروط وأحكام الاستخدام',
-    sub: 'سارية المفعول: ديسمبر 2026 • الإصدار 1.0.9',
+    dTitle: 'Ur Chat — حذف الحساب والبيانات',
+    sub: 'سارية المفعول: 20 ديسمبر 2026 • الإصدار 1.0.9',
+    footer: '© 2026 AlphaX Project. جميع الحقوق محفوظة. • Ur Chat v1.0.9 • سارية المفعول: 20 ديسمبر 2026',
     pContact: 'التواصل الرسمي لطلبات الخصوصية والبيانات',
     tContact: 'التواصل الرسمي للدعم والاستفسارات القانونية',
+    dContact: 'طلب حذف الحساب عبر البريد الإلكتروني (لغير المثبّتين للتطبيق)',
     pills: [
       ['تشفير E2EE', 'محادثات خاصة مشفّرة بالكامل'],
       ['بدون بيع بيانات', 'لا إعلانات ولا شبكات تتبّع'],
@@ -19,31 +23,40 @@ const LEGAL_I18N = {
       ['2. البيانات التي نعالجها', 'نعتمد مبدأ تقليل البيانات ونعالج فقط المعلومات اللازمة لتشغيل الخدمة:', ['<strong>معلومات الحساب:</strong> الاسم المعروض، اسم المستخدم الفريد، البريد الإلكتروني، والصورة الشخصية (اختيارية).', '<strong>محتوى التواصل:</strong> الرسائل الخاصة (مشفّرة من طرف إلى طرف)، رسائل الغرف العامة، القصص، والوسائط التي تختار إرسالها.', '<strong>بيانات الأمان والتشغيل:</strong> رمز إشعارات الجهاز (FCM) لإيصال التنبيهات، وسجلات البلاغات والحظر لحماية المجتمع.']],
       ['3. الموقع الجغرافي (ما يُرسل وما يراه الآخرون)', 'الوصول إلى الموقع اختياري تماماً ولا يُفعَّل إلا عند منح الإذن واستخدام الاستكشاف القريب أو الخريطة أو مشاركة الموقع:', ['<strong>الأذونات:</strong> <code>ACCESS_FINE_LOCATION</code> و<code>ACCESS_COARSE_LOCATION</code>.', '<strong>ما يُرسل إلى الخادم:</strong> إحداثيات موقعك عند تفعيل الميزة لحساب المسافة وترتيب المستخدمين القريبين.', '<strong>ما يراه الآخرون:</strong> مسافة تقريبية ودبوساً مموّهاً على الخريطة (بإزاحة تقارب 220 متراً) — لا يُكشف عنوانك الدقيق أو إحداثياتك الخام، ويمكنك إخفاء موقعك فوراً من إعدادات الخصوصية.']],
       ['4. أذونات الجهاز وتحديث الإصدار 1.0.9', 'يطلب Ur Chat الأذونات الضرورية فقط عند استخدام الميزة المرتبطة بها:', ['<strong>الكاميرا (CAMERA):</strong> لمكالمات الفيديو، القصص، وتحديث الصورة الشخصية.', '<strong>الميكروفون (RECORD_AUDIO):</strong> للرسائل الصوتية ومكالمات الصوت والفيديو.', '<strong>الصور والوسائط:</strong> لاختيار الصور ومقاطع الفيديو ومشاركتها.', '<strong>الإشعارات (POST_NOTIFICATIONS):</strong> لتنبيهات الرسائل الجديدة والمكالمات الواردة.', '<strong>البصمة (USE_BIOMETRIC):</strong> اختيارية لقفل التطبيق محلياً فقط؛ لا تغادر بيانات البصمة جهازك.', '<strong>الشبكة:</strong> لتشغيل الاتصال بالخدمة بأمان.'], 'ملاحظة: بدءاً من الإصدار <strong>1.0.9</strong>، أُزيلت أذونات البلوتوث وحالة الهاتف ومشاركة الشاشة وإعفاء البطارية وتثبيت التطبيقات من مصادر خارجية من ملف التطبيق النهائي. قد تكون إصدارات أقدم قد احتوت على بعضها كإعدادات افتراضية لمكتبات مدمجة.'],
-      ['5. التشفير وأمان البيانات', 'نحمي بياناتك وفق معايير أمان حديثة:', ['الرسائل الخاصة محمية بتشفير من طرف إلى طرف (E2EE) باستخدام <strong>X25519</strong> و<strong>AES-256-GCM</strong>، والمفاتيح الخاصة محفوظة داخل Android Keystore.', 'جميع الاتصالات مشفّرة عبر HTTPS / TLS فقط.', 'نحن لا نبيع بياناتك الشخصية ولا نشاركها مع أي شبكات إعلانية أو جهات تتبّع.']],
-      ['6. مزوّدو الخدمة الموثوقون', 'نستخدم مزوّدي بنية تحتية لتشغيل الميزات الأساسية فقط:', ['<strong>Supabase:</strong> المصادقة، قاعدة البيانات، وتخزين الملفات.', '<strong>Firebase Cloud Messaging (Google):</strong> الإشعارات الفورية.', '<strong>Agora:</strong> مكالمات الصوت والفيديو.']],
-      ['7. الاحتفاظ بالبيانات وحذف الحساب (30 يوماً)', 'يمكنك حذف حسابك في أي وقت عبر <strong>الإعدادات ← الحساب ← حذف الحساب</strong>:', ['<strong>خلال 30 يوماً (قابل للاسترجاع):</strong> يُسجَّل خروجك فوراً ويُخفى ملفك عن الآخرين (يظهر كـ «مستخدم غير متاح») ويُزال من الخريطة والاستكشاف. تبقى البيانات محفوظة مؤقتاً فقط لإلغاء الحذف بتسجيل الدخول مجدداً.', '<strong>بعد 30 يوماً (حذف نهائي):</strong> يُحذف ملفك وبيانات الدخول والوسائط والقصص والإعدادات نهائياً من الأنظمة النشطة ولا يمكن استرجاعها. قد يبقى فقط حد أدنى من سجلات الأمان غير القابلة للتعريف أو النسخ الاحتياطية المؤقتة حتى انتهاء مدتها تلقائياً.']],
-      ['8. خصوصية القُصّر والتحديثات', 'تطبيق Ur Chat غير مخصّص للأطفال دون سن 13 عاماً، ولا نجمع عن قصد بيانات شخصية منهم. قد نحدّث هذه السياسة دورياً لمواكبة تطوير الميزات والمتطلبات القانونية للمتاجر.'],
+      ['5. التشفير وأمان البيانات', 'نحمي بياناتك وفق معايير أمان حديثة:', ['الرسائل الخاصة محمية بتشفير من طرف إلى طرف (E2EE) باستخدام <strong>X25519</strong> و<strong>AES-256-GCM</strong>، والمفاتيح الخاصة محفوظة محلياً داخل Android Keystore — <strong>ولا يمكن لـ AlphaX Project فك تشفيرها أو قراءتها</strong>.', 'جميع الاتصالات مشفّرة عبر HTTPS / TLS فقط.', 'نحن لا نبيع بياناتك الشخصية ولا نشاركها مع أي شبكات إعلانية أو جهات تتبّع.']],
+      ['6. مزوّدو الخدمة والغرض الدقيق من كل SDK', 'نستخدم مزوّدي بنية تحتية موثوقين لتشغيل الميزات الأساسية فقط:', ['<strong>Supabase:</strong> المصادقة، قاعدة البيانات، تخزين الوسائط، الغرف، وحالة الهدايا ومزايا الحساب.', '<strong>Firebase Cloud Messaging (Google):</strong> إيصال الإشعارات الفورية للرسائل والمكالمات.', '<strong>Agora:</strong> تشغيل مكالمات الصوت والفيديو الفورية فقط أثناء الاتصال.', '<strong>خدمة البحث عن GIF:</strong> جلب الصور المتحركة عند استخدامك لأيقونة GIF داخل المحادثة.', '<strong>المساعد الذكي (Ur AI):</strong> يعالج فقط الرسائل التي ترسلها مباشرةً إلى المساعد، ولا يصل أبداً إلى رسائلك الخاصة المشفّرة (E2EE).']],
+      ['7. الاحتفاظ بالبيانات وحذف الحساب والنسخ الاحتياطية', 'يمكنك حذف حسابك في أي وقت من داخل التطبيق أو عبر صفحة <a href="./delete-account.html">حذف الحساب</a>:', ['<strong>خلال 30 يوماً (قابل للاسترجاع):</strong> يُسجَّل خروجك فوراً ويُخفى ملفك عن الآخرين (يظهر كـ «مستخدم غير متاح») ويُزال من الخريطة والاستكشاف. تبقى البيانات محفوظة مؤقتاً فقط لإلغاء الحذف بتسجيل الدخول مجدداً.', '<strong>بعد 30 يوماً (حذف نهائي):</strong> يُحذف ملفك وبيانات الدخول والوسائط والقصص والإعدادات نهائياً من الأنظمة النشطة ولا يمكن استرجاعها.', '<strong>النسخ الاحتياطية وسجلات الأمان:</strong> تنتهي صلاحية النسخ الاحتياطية الآلية تلقائياً خلال <strong>30 إلى 90 يوماً</strong> كحد أقصى. لا يمكن فك تشفير الرسائل المشفّرة (E2EE) من طرفنا حتى داخل النسخ الاحتياطية.']],
+      ['8. خصوصية القُصّر والتحديثات', 'تطبيق Ur Chat غير مخصّص للأطفال دون سن 13 عاماً، ولا نجمع عن قصد بيانات شخصية منهم. قد نحدّث هذه السياسة دورياً مع توحيد تاريخ السريان ورقم الإصدار في جميع الصفحات واللغات.'],
     ],
     terms: [
       ['1. قبول الشروط والأهلية', 'يمثّل استخدامك لتطبيق <strong>Ur Chat</strong> المقدّم من <strong>AlphaX Project</strong> موافقةً على هذه الشروط وسياسة الخصوصية. يجب أن يكون عمرك 13 عاماً على الأقل (أو السن القانوني المطلوب في بلدك).'],
       ['2. أمان الحساب والمسؤولية الفردية', 'أنت مسؤول عن حماية بيانات الدخول وعن جميع الأنشطة الصادرة من حسابك. أبلغنا فوراً عبر <a href="mailto:urchat26@gmail.com">urchat26@gmail.com</a> عند الاشتباه بأي استخدام غير مصرّح به.'],
-      ['3. قواعد المجتمع وعدم التسامح المطلق', 'نطبّق سياسة عدم تسامح مطلق تجاه المحتوى المسيء. يُحظر:', ['التحرش، التنمر، التهديد، أو خطاب الكراهية والتمييز.', 'المحتوى الإباحي، العنيف، غير القانوني، أو الضار بالقُصّر.', 'الاحتيال، انتحال الشخصية، السبام، أو الروابط الضارة.', 'انتهاك خصوصية الآخرين أو حقوق الملكية الفكرية.']],
-      ['4. الغرف العامة والمكالمات والمحادثات', 'تتحمّل المسؤولية الكاملة عن المحتوى الذي ترسله. يُمنع تسجيل المكالمات أو إعادة نشر محادثات وصور الآخرين دون موافقتهم الصريحة.'],
-      ['5. أدوات الأمان والإشراف والحظر', 'يمكنك حظر أي مستخدم والإبلاغ عن أي مخالفة من داخل التطبيق. يراجع فريق الإشراف البلاغات وقد يتخذ التحذير أو الكتم أو التعليق أو الإغلاق النهائي، مع إمكانية الاعتراض عبر الدعم.'],
-      ['6. الملكية الفكرية وترخيص المحتوى', 'جميع علامات وتصاميم وبرمجيات Ur Chat مملوكة لـ <strong>AlphaX Project</strong>. تحتفظ بملكية المحتوى الذي تنشئه مع منحنا ترخيصاً محدوداً لعرضه وإيصاله حسب إعدادات خصوصيتك.'],
-      ['7. إخلاء المسؤولية وقابلية الفصل', 'تُقدَّم الخدمة «كما هي» و«حسب التوفر» دون ضمانات بعدم الانقطاع. إذا تبيّن عدم قابلية تنفيذ أي بند، تبقى بقية البنود سارية بالكامل.'],
+      ['3. المحتوى المولّد بالمستخدم (UGC) وعدم التسامح المطلق', 'نطبّق سياسة عدم تسامح مطلق تجاه المحتوى المسيء في الغرف العامة والقصص والمحادثات. يُحظر:', ['التحرش، التنمر، التهديد، أو خطاب الكراهية والتمييز.', 'المحتوى الإباحي، العنيف، غير القانوني، أو الضار بالقُصّر.', 'الاحتيال، انتحال الشخصية، السبام، أو الروابط الضارة.', 'انتهاك خصوصية الآخرين أو حقوق الملكية الفكرية.']],
+      ['4. المساعد الذكي (Ur AI) وتمييز البوتات', 'تُميَّز ردود المساعد الآلي <strong>Ur AI</strong> بوضوح بشارة واسم خاص يفرّقها عن المستخدمين البشريين. قد تحتوي الردود الآلية على أخطاء ولا تُعد استشارة طبية أو قانونية أو مالية.'],
+      ['5. العناصر الافتراضية والألعاب المصغّرة (لا قمار)', 'أي هدايا افتراضية أو إطارات أو مزايا VIP أو عناصر داخل التطبيق مخصصة للاستخدام الترفيهي فقط، وليس لها قيمة نقدية حقيقية، وهي <strong>غير قابلة للاسترداد أو التحويل إلى نقود</strong> إلا حسب ما تفرضه سياسة المتجر والقانون المعمول به. جميع الألعاب المصغّرة (مثل عجلة الحظ) هي للترفيه فقط، ولا يتضمن التطبيق أي قمار أو مراهنة بأموال حقيقية.'],
+      ['6. أدوات الأمان والإشراف والحظر', 'يمكنك حظر أي مستخدم والإبلاغ عن أي مخالفة من داخل التطبيق. يراجع فريق الإشراف البلاغات ويتخذ التحذير أو الكتم أو التعليق أو الإغلاق النهائي، مع إمكانية الاعتراض عبر الدعم أو البريد <a href="mailto:urchat26@gmail.com">urchat26@gmail.com</a>.'],
+      ['7. الملكية الفكرية وإخلاء المسؤولية وقابلية الفصل', 'جميع علامات وتصاميم وبرمجيات Ur Chat مملوكة لـ <strong>AlphaX Project</strong>. تُقدَّم الخدمة «كما هي» و«حسب التوفر». إذا تبيّن عدم قابلية تنفيذ أي بند، تبقى بقية البنود سارية بالكامل.'],
       ['8. التعديلات', 'تحتفظ <strong>AlphaX Project</strong> بالحق في تحديث هذه الشروط عند الحاجة، ويُعد استمرارك في استخدام التطبيق قبولاً بالتحديثات.'],
+    ],
+    delete: [
+      ['1. الحذف المباشر من داخل التطبيق (الأسرع)', 'إذا كان التطبيق مثبتاً لديك، يمكنك حذف حسابك فوراً عبر:', ['افتح <strong>Ur Chat</strong> وانتقل إلى <strong>الملف الشخصي ← الإعدادات ← الحساب</strong>.', 'اضغط على <strong>حذف الحساب</strong> وأكّد الطلب.', 'يُسجَّل خروجك فوراً ويُخفى ملفك عن الآخرين (يظهر كـ «مستخدم غير متاح»).']],
+      ['2. طلب الحذف عبر الويب أو البريد (بعد إلغاء التثبيت)', 'إذا قمت بإلغاء تثبيت التطبيق أو تعذّر عليك تسجيل الدخول، أرسل طلباً إلى <a href="mailto:urchat26@gmail.com?subject=Ur%20Chat%20-%20Account%20Deletion%20Request">urchat26@gmail.com</a> يتضمن:', ['<strong>عنوان الرسالة:</strong> Ur Chat - Account Deletion Request', '<strong>المحتوى:</strong> اسم المستخدم (@username) أو البريد الإلكتروني المسجّل في الحساب.']],
+      ['3. المدة الزمنية وما يُحذف', 'مواعيد الاستجابة والحذف واضحة ومحددة:', ['<strong>زمن الرد الأولي:</strong> خلال <strong>7 أيام عمل</strong> كحد أقصى للطلبات المرسلة عبر البريد.', '<strong>فترة التراجع (30 يوماً):</strong> يمكنك إلغاء الحذف بتسجيل الدخول خلال 30 يوماً.', '<strong>الحذف النهائي:</strong> بعد 30 يوماً تُحذف بيانات الحساب والملف والوسائط والقصص والإعدادات نهائياً من الأنظمة النشطة، وتنتهي صلاحية النسخ الاحتياطية الآلية خلال <strong>30 إلى 90 يوماً</strong>.']],
     ],
   },
   en: {
     dir: 'ltr',
     navPrivacy: 'Privacy Policy',
     navTerms: 'Terms of Service',
+    navDelete: 'Delete Account',
     pTitle: 'Ur Chat — Privacy Policy',
     tTitle: 'Ur Chat — Terms of Service',
-    sub: 'Effective: December 2026 • Version 1.0.9',
+    dTitle: 'Ur Chat — Account & Data Deletion',
+    sub: 'Effective: December 20, 2026 • Version 1.0.9',
+    footer: '© 2026 AlphaX Project. All rights reserved. • Ur Chat v1.0.9 • Effective: December 20, 2026',
     pContact: 'Official Privacy & Data Requests',
     tContact: 'Official Support & Legal Inquiries',
+    dContact: 'Request Account Deletion by Email (Uninstalled Users)',
     pills: [
       ['E2EE Messaging', 'Private chats encrypted end-to-end'],
       ['No Data Selling', 'No ad networks or trackers'],
@@ -55,20 +68,25 @@ const LEGAL_I18N = {
       ['2. Information We Collect (Data Minimization)', 'We collect only the information needed to operate core features:', ['<strong>Account Information:</strong> Display name, unique username, email address, and optional profile photo.', '<strong>Communications Content:</strong> End-to-end encrypted direct messages, public room messages, stories, and media you choose to share.', '<strong>Safety & Technical Signals:</strong> Push notification token (FCM) for delivery, and report/block records used solely for community safety.']],
       ['3. Location Data (What Is Sent & What Others See)', 'Location access is entirely optional and active only when you enable Nearby discovery, the live map, or chat location sharing:', ['<strong>Permissions:</strong> <code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code>.', '<strong>Sent to our servers:</strong> Your coordinates when you enable these features to calculate distance and display nearby users.', '<strong>Visible to others:</strong> Only an approximate distance and a privacy-fuzzed map pin (~220m offset) — never your exact address or raw GPS coordinates. Hide anytime in Privacy Settings.']],
       ['4. Device Permissions & Version 1.0.9 Update', 'Ur Chat requests permissions strictly when you use the related feature:', ['<strong>Camera (CAMERA):</strong> Video calls, stories, and avatar updates.', '<strong>Microphone (RECORD_AUDIO):</strong> Voice notes and voice/video calls.', '<strong>Photos & Media:</strong> Gallery selection for chats and stories.', '<strong>Notifications (POST_NOTIFICATIONS):</strong> New messages and incoming call alerts.', '<strong>Biometrics (USE_BIOMETRIC):</strong> Optional local app lock only; never leaves your device.', '<strong>Network:</strong> Secure connection to the Service.'], 'Version notice: Starting in <strong>1.0.9</strong>, Bluetooth, Phone State, Screen Capture, Battery Optimization Exemption, and Unknown-App Install permissions were explicitly removed from the manifest. Earlier pre-1.0.9 builds may have included some via bundled SDK defaults.'],
-      ['5. Encryption & Data Security', 'We protect your data using modern security standards:', ['Direct messages use E2EE (<strong>X25519</strong> + <strong>AES-256-GCM</strong>) with private keys stored in Android Keystore.', 'All traffic uses HTTPS / TLS only.', 'We never sell, rent, or share personal data with advertisers or data brokers.']],
-      ['6. Trusted Infrastructure Providers', 'Core service providers used strictly to deliver functionality:', ['<strong>Supabase:</strong> Authentication, database, and media storage.', '<strong>Firebase Cloud Messaging (Google):</strong> Push notification delivery.', '<strong>Agora:</strong> Real-time voice and video calling.']],
-      ['7. Data Retention & Account Deletion (30 Days)', 'You can delete your account anytime via <strong>Settings → Account → Delete Account</strong>:', ['<strong>30-day grace period (recoverable):</strong> You are signed out immediately, your profile is hidden ("User Unavailable"), and removed from Nearby and the map. Data is temporarily kept solely so you can cancel by signing back in.', '<strong>After 30 days (permanent deletion):</strong> Your profile, credentials, stored media, avatar, stories, and settings are permanently erased from active systems and cannot be recovered. Only minimal non-identifying safety records or expiring automated backups may remain briefly as required by law.']],
-      ['8. Children’s Privacy & Updates', 'Ur Chat is not directed to children under 13, and we do not knowingly collect personal data from them. We may update this Privacy Policy as features evolve or legal requirements change.'],
+      ['5. Encryption & Data Security', 'We protect your data using modern security standards:', ['Direct messages use E2EE (<strong>X25519</strong> + <strong>AES-256-GCM</strong>) with private keys stored in Android Keystore — <strong>AlphaX Project cannot decrypt or read them</strong>.', 'All traffic uses HTTPS / TLS only.', 'We never sell, rent, or share personal data with advertisers or data brokers.']],
+      ['6. Service Providers & Exact SDK Purpose', 'Core service providers used strictly to deliver functionality:', ['<strong>Supabase:</strong> Authentication, database, media storage, live rooms, and gift/VIP state.', '<strong>Firebase Cloud Messaging (Google):</strong> Push notification delivery for messages and calls.', '<strong>Agora:</strong> Real-time voice and video calling solely during active calls.', '<strong>GIF Search Service:</strong> Fetching GIFs only when you tap the GIF picker in chat.', '<strong>AI Assistant (Ur AI):</strong> Processes only messages sent directly to the assistant; it never accesses your E2EE direct messages.']],
+      ['7. Data Retention, Backups & Account Deletion', 'Delete your account anytime in-app or via our <a href="./delete-account.html">Account Deletion page</a>:', ['<strong>30-day grace period (recoverable):</strong> You are signed out immediately, your profile is hidden ("User Unavailable"), and removed from Nearby and the map. Data is temporarily kept solely so you can cancel by signing back in.', '<strong>After 30 days (permanent deletion):</strong> Your profile, credentials, stored media, avatar, stories, and settings are permanently erased from active systems and cannot be recovered.', '<strong>Backups & security logs:</strong> Automated backups expire automatically within <strong>30 to 90 days</strong>. E2EE direct messages remain undecryptable by us even inside backups.']],
+      ['8. Children’s Privacy & Updates', 'Ur Chat is not directed to children under 13, and we do not knowingly collect personal data from them. Effective dates and version numbers are kept consistent across all languages and pages.'],
     ],
     terms: [
       ['1. Acceptance & Eligibility', 'By using <strong>Ur Chat</strong>, provided by <strong>AlphaX Project</strong>, you agree to these Terms of Service and our Privacy Policy. You must be at least 13 years old (or the minimum legal age in your country).'],
       ['2. Account Security & Responsibility', 'You are responsible for safeguarding your login credentials and all activity under your account. Notify us immediately at <a href="mailto:urchat26@gmail.com">urchat26@gmail.com</a> if you suspect unauthorized access.'],
-      ['3. Acceptable Use & Zero-Tolerance Policy', 'We enforce strict zero tolerance for objectionable content and abuse. Prohibited:', ['Harassment, bullying, threats, hate speech, or discrimination.', 'Sexually explicit, violent, illegal, or child-endangering content.', 'Fraud, impersonation, spam, phishing, or malicious links.', 'Privacy or intellectual property infringement.']],
-      ['4. Live Rooms, Calls & Messaging', 'You are solely responsible for content you share. Recording calls or redistributing others’ private messages or media without explicit consent is prohibited.'],
-      ['5. Safety Tools, Reporting & Moderation', 'Users can block accounts and report violations inside the app. Our team may warn, mute, suspend, or permanently terminate accounts to protect community safety. Suspended users may appeal via Support.'],
-      ['6. Intellectual Property', 'All Ur Chat trademarks, designs, code, and branding belong exclusively to <strong>AlphaX Project</strong>. You retain ownership of your content while granting a limited license to deliver it per your privacy settings.'],
-      ['7. Disclaimers & Severability', 'The Service is provided “as is” and “as available”. If any provision is held unenforceable, the remaining provisions remain in full effect.'],
+      ['3. User-Generated Content (UGC) & Zero Tolerance', 'We enforce strict zero tolerance for objectionable content across rooms, stories, and chats. Prohibited:', ['Harassment, bullying, threats, hate speech, or discrimination.', 'Sexually explicit, violent, illegal, or child-endangering content.', 'Fraud, impersonation, spam, phishing, or malicious links.', 'Privacy or intellectual property infringement.']],
+      ['4. AI Assistant (Ur AI) Transparency', 'Automated replies from <strong>Ur AI</strong> are clearly labeled and distinguished from human users. AI outputs may contain inaccuracies and do not constitute medical, legal, or financial advice.'],
+      ['5. Virtual Items, Gifts & Mini-Games (No Gambling)', 'Any virtual gifts, frames, VIP perks, or in-app digital items are for entertainment inside Ur Chat only, have no real-world monetary value, and are <strong>non-refundable and non-convertible to cash</strong> except where required by store policy or applicable law. Mini-games (such as Lucky Spin) are strictly for entertainment — no real-money gambling or wagering is offered.'],
+      ['6. Safety Tools, Reporting & Moderation', 'Users can block accounts and report violations inside the app. Our team may warn, mute, suspend, or permanently terminate accounts to protect community safety. Suspended users may appeal via Support or <a href="mailto:urchat26@gmail.com">urchat26@gmail.com</a>.'],
+      ['7. Intellectual Property, Disclaimers & Severability', 'All Ur Chat trademarks, designs, code, and branding belong exclusively to <strong>AlphaX Project</strong>. The Service is provided “as is” and “as available”. If any provision is held unenforceable, the remaining provisions remain in full effect.'],
       ['8. Changes', '<strong>AlphaX Project</strong> may update these Terms periodically. Continued use constitutes acceptance.'],
+    ],
+    delete: [
+      ['1. Delete Directly In-App (Fastest)', 'If Ur Chat is still installed on your device:', ['Open <strong>Ur Chat</strong> and go to <strong>Profile → Settings → Account</strong>.', 'Tap <strong>Delete Account</strong> and confirm your request.', 'You are signed out immediately and your profile is hidden ("User Unavailable").']],
+      ['2. Request Deletion via Email (If Uninstalled)', 'If you uninstalled Ur Chat or cannot sign in, email <a href="mailto:urchat26@gmail.com?subject=Ur%20Chat%20-%20Account%20Deletion%20Request">urchat26@gmail.com</a> with:', ['<strong>Subject:</strong> Ur Chat - Account Deletion Request', '<strong>Details:</strong> Your registered username (@username) or email address.']],
+      ['3. Processing Timeline & What Gets Deleted', 'Clear response and deletion schedule:', ['<strong>Initial response time:</strong> Within <strong>7 business days</strong> for email requests.', '<strong>30-day recovery window:</strong> Sign back in within 30 days to cancel deletion.', '<strong>Permanent removal:</strong> After 30 days, your profile, credentials, media, stories, and settings are permanently deleted from active systems. Automated backups expire within <strong>30 to 90 days</strong>.']],
     ],
   },
   tr: {
@@ -345,16 +363,26 @@ function setLang(lang) {
   document.documentElement.dir = d.dir;
   document.getElementById('navPrivacy').textContent = d.navPrivacy;
   document.getElementById('navTerms').textContent = d.navTerms;
-  document.getElementById('pageTitle').textContent = currentPage === 'privacy' ? d.pTitle : d.tTitle;
+  const navDel = document.getElementById('navDelete');
+  if (navDel) navDel.textContent = d.navDelete || LEGAL_I18N.en.navDelete;
+  document.getElementById('pageTitle').textContent =
+    currentPage === 'privacy' ? d.pTitle : currentPage === 'terms' ? d.tTitle : (d.dTitle || LEGAL_I18N.en.dTitle);
   document.getElementById('pageSubtitle').textContent = d.sub;
-  document.getElementById('contactTitle').textContent = currentPage === 'privacy' ? d.pContact : d.tContact;
+  document.getElementById('contactTitle').textContent =
+    currentPage === 'privacy' ? d.pContact : currentPage === 'terms' ? d.tContact : (d.dContact || LEGAL_I18N.en.dContact);
+  const foot = document.getElementById('pageFooter');
+  if (foot) foot.textContent = d.footer || LEGAL_I18N.en.footer;
 
   const pillsEl = document.getElementById('pills');
   if (pillsEl) {
     pillsEl.innerHTML = d.pills.map(p => `<div class="pill"><strong>${p[0]}</strong><span>${p[1]}</span></div>`).join('');
   }
 
-  const list = currentPage === 'privacy' ? d.privacy : d.terms;
+  const list = currentPage === 'privacy'
+    ? d.privacy
+    : currentPage === 'terms'
+      ? d.terms
+      : (d.delete || LEGAL_I18N.en.delete);
   document.getElementById('sections').innerHTML = list.map(s => {
     const title = s[0];
     const body = s[1] ? `<p>${s[1]}</p>` : '';
