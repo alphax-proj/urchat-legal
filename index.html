@@ -8,7 +8,7 @@
   <style>
     :root { --orange:#FF6B00; --deep:#EA580C; --soft:#FFF7ED; --ink:#0F172A; --muted:#475569; --line:#E2E8F0; --bg:#F8FAFC; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
     header { background:linear-gradient(135deg,#0F172A 0%,#1E293B 45%,#EA580C 130%); color:#fff; padding:48px 20px 64px; text-align:center; }
     .brand { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); padding:5px 14px; border-radius:999px; font-size:12.5px; font-weight:700; letter-spacing:.3px; margin-bottom:14px; }
     header h1 { margin:0 0 8px; font-size:32px; font-weight:800; letter-spacing:-.4px; }
@@ -51,59 +51,72 @@
       <div class="summary">
         <div class="pill"><strong>تشفير E2EE</strong><span>محادثات خاصة مشفّرة بالكامل</span></div>
         <div class="pill"><strong>بدون بيع بيانات</strong><span>لا إعلانات ولا شبكات تتبّع</span></div>
-        <div class="pill"><strong>حذف ذاتي</strong><span>تحكّم كامل من داخل التطبيق</span></div>
-        <div class="pill"><strong>أذونات دنيا</strong><span>نطلب الضروري فقط عند الاستخدام</span></div>
+        <div class="pill"><strong>حذف بمرحلتين</strong><span>30 يوماً للتراجع ثم حذف نهائي</span></div>
+        <div class="pill"><strong>موقع مموّه</strong><span>إزاحة ~220م وخيار الإخفاء الكامل</span></div>
       </div>
 
-      <section class="card"><h2>1. المقدمة ونطاق التطبيق</h2><p>تلتزم <strong>AlphaX Project</strong> («نحن») بحماية خصوصيتك وأمان بياناتك الشخصية عند استخدام تطبيق <strong>Ur Chat</strong> («الخدمة»). توضّح هذه السياسة بشفافية البيانات التي نعالجها، والأذونات التي يطلبها التطبيق، وآليات الحماية والتشفير، وحقوقك الكاملة في التحكم ببياناتك أو حذفها.</p></section>
+      <section class="card"><h2>1. المقدمة ونطاق السياسة</h2><p>تُصدر <strong>AlphaX Project</strong> («نحن») سياسة الخصوصية هذه لتوضيح كيفية جمع المعلومات واستخدامها وحمايتها عند استخدام تطبيق <strong>Ur Chat</strong> («الخدمة»). تحكم هذه السياسة بياناتك الشخصية وأذونات جهازك وخيارات التحكم المتاحة لك.</p></section>
 
       <section class="card">
-        <h2>2. البيانات التي نعالجها والحد الأدنى منها</h2>
+        <h2>2. البيانات التي نعالجها</h2>
         <ul>
-          <li><strong>بيانات الحساب:</strong> الاسم المعروض، اسم المستخدم الفريد، البريد الإلكتروني، والصورة الشخصية (اختيارية).</li>
-          <li><strong>محتوى التواصل:</strong> الرسائل الخاصة (المشفّرة من طرف إلى طرف)، رسائل الغرف العامة، القصص، والوسائط التي تختار مشاركتها.</li>
-          <li><strong>المؤشرات الفنية والأمان:</strong> رمز إشعارات الجهاز (FCM) لإيصال التنبيهات، وسجلات البلاغات والحظر لحماية المجتمع.</li>
+          <li><strong>معلومات الحساب:</strong> الاسم المعروض، اسم المستخدم الفريد، البريد الإلكتروني، والصورة الشخصية (اختيارية).</li>
+          <li><strong>محتوى التواصل:</strong> الرسائل الخاصة (مشفّرة من طرف إلى طرف)، رسائل الغرف العامة، القصص، والوسائط التي تختار إرسالها.</li>
+          <li><strong>بيانات الأمان والتشغيل:</strong> رمز إشعارات الجهاز (FCM) لإيصال التنبيهات، وسجلات البلاغات والحظر لحماية المجتمع.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>3. تفصيل الأذونات المستخدمة بدقة</h2>
+        <h2>3. الموقع الجغرافي (ما يُرسل وما يراه الآخرون)</h2>
+        <p>الوصول إلى الموقع اختياري تماماً ولا يُفعَّل إلا إذا منحت الإذن واستخدمت ميزات الاستكشاف القريب أو الخريطة أو مشاركة الموقع في المحادثة:</p>
         <ul>
-          <li><strong>الكاميرا (CAMERA):</strong> لالتقاط صور القصص، تحديث الصورة الشخصية، وإجراء مكالمات الفيديو.</li>
-          <li><strong>الميكروفون (RECORD_AUDIO):</strong> لتسجيل الرسائل الصوتية وإجراء مكالمات الصوت والفيديو.</li>
-          <li><strong>الصور والوسائط:</strong> لاختيار الصور أو المقاطع من المعرض ومشاركتها في المحادثات أو القصص.</li>
-          <li><strong>الموقع الجغرافي التقريبي (ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION):</strong> اختياري تماماً ويُستخدم فقط عند تفعيل ميزة الاستكشاف القريب والخريطة لعرض مسافات تقريبية دون كشف موقعك الدقيق، مع خيار الإخفاء الكامل من إعدادات الخصوصية.</li>
-          <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإيصال تنبيهات الرسائل الجديدة والمكالمات الواردة.</li>
-          <li><strong>المصادقة البيومترية (USE_BIOMETRIC):</strong> اختيارية لقفل التطبيق محلياً فقط؛ لا نجمع ولا نرسل أي بيانات بصمة لخوادمنا.</li>
-          <li><strong>الشبكة (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> لتأمين الاتصال بالخدمة.</li>
+          <li><strong>الأذونات:</strong> <code>ACCESS_FINE_LOCATION</code> و<code>ACCESS_COARSE_LOCATION</code>.</li>
+          <li><strong>ما يُرسل إلى الخادم:</strong> إحداثيات موقعك عند تفعيل الميزة لحساب المسافة وترتيب المستخدمين القريبين.</li>
+          <li><strong>ما يراه المستخدمون الآخرون:</strong> مسافة تقريبية ودبوساً مموّهاً على الخريطة (بإزاحة تقارب 220 متراً للحفاظ على خصوصيتك) — لا يرى الآخرون عنوانك الدقيق أو إحداثياتك الخام. يمكنك إخفاء ظهورك على الخريطة أو في «القريب» فوراً من إعدادات الخصوصية.</li>
         </ul>
-        <div class="note">لا يطلب Ur Chat أذونات البلوتوث، أو مشاركة الشاشة، أو حالة الهاتف، أو إعفاء البطارية، أو تثبيت تطبيقات من مصادر خارجية.</div>
       </section>
 
       <section class="card">
-        <h2>4. التشفير من طرف إلى طرف وأمان المعلومات</h2>
+        <h2>4. أذونات الجهاز وتحديث الإصدار 1.0.9</h2>
         <ul>
-          <li>تُحمى المحادثات الخاصة بتشفير من طرف إلى طرف (E2EE) وفق معايير <strong>X25519</strong> و<strong>AES-256-GCM</strong>، وتُحفظ المفاتيح الخاصة محلياً داخل المخزن الآمن في جهازك (Android Keystore).</li>
-          <li>تُنقل جميع البيانات عبر اتصالات مشفّرة بالكامل (HTTPS / TLS).</li>
+          <li><strong>الكاميرا (CAMERA):</strong> لمكالمات الفيديو، القصص، وتحديث الصورة الشخصية.</li>
+          <li><strong>الميكروفون (RECORD_AUDIO):</strong> للرسائل الصوتية ومكالمات الصوت والفيديو.</li>
+          <li><strong>الصور والوسائط:</strong> لاختيار الصور ومقاطع الفيديو ومشاركتها.</li>
+          <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لتنبيهات الرسائل الجديدة والمكالمات الواردة.</li>
+          <li><strong>البصمة البيومترية (USE_BIOMETRIC):</strong> اختيارية لقفل التطبيق محلياً فقط؛ لا تغادر بيانات البصمة جهازك.</li>
+          <li><strong>الشبكة (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> لتشغيل الاتصال بالخدمة.</li>
+        </ul>
+        <div class="note">ملاحظة حول الإصدارات: بدءاً من الإصدار <strong>1.0.9</strong>، تمت إزالة أذونات البلوتوث (BLUETOOTH / BLUETOOTH_CONNECT)، وحالة الهاتف (READ_PHONE_STATE)، ومشاركة الشاشة (FOREGROUND_SERVICE_MEDIA_PROJECTION)، وإعفاء البطارية، وتثبيت التطبيقات من مصادر خارجية من ملف التطبيق النهائي. قد تكون إصدارات أقدم قبل 1.0.9 قد احتوت على بعض هذه الأذونات كإعدادات افتراضية لبعض المكتبات المدمجة.</div>
+      </section>
+
+      <section class="card">
+        <h2>5. التشفير من طرف إلى طرف وأمان البيانات</h2>
+        <ul>
+          <li>الرسائل الخاصة محمية بتشفير من طرف إلى طرف (E2EE) باستخدام <strong>X25519</strong> و<strong>AES-256-GCM</strong>، وتُحفظ المفاتيح الخاصة محلياً داخل مخزن الأمان العتادي بالجهاز (Android Keystore).</li>
+          <li>جميع الاتصالات منقولة عبر HTTPS / TLS فقط.</li>
           <li>نحن لا نبيع بياناتك الشخصية ولا نشاركها مع أي شبكات إعلانية أو جهات تتبّع.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>5. مزوّدو البنية التحتية الموثوقون</h2>
+        <h2>6. مزوّدو الخدمة الموثوقون</h2>
         <ul>
-          <li><strong>Supabase:</strong> للمصادقة، قاعدة البيانات، وتخزين الوسائط.</li>
-          <li><strong>Firebase Cloud Messaging (Google):</strong> لتوصيل الإشعارات الفورية.</li>
-          <li><strong>Agora:</strong> لتشغيل مكالمات الصوت والفيديو الفورية.</li>
+          <li><strong>Supabase:</strong> المصادقة، قاعدة البيانات، وتخزين الملفات.</li>
+          <li><strong>Firebase Cloud Messaging (Google):</strong> توصيل الإشعارات الفورية.</li>
+          <li><strong>Agora:</strong> تشغيل مكالمات الصوت والفيديو.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>6. الاحتفاظ بالبيانات وحقوق المستخدم والحذف</h2>
-        <p>نحتفظ ببياناتك فقط طوال فترة نشاط حسابك. وفق مبادئ الخصوصية العالمية (بما فيها GDPR)، يمكنك تعديل بياناتك أو تجميد حسابك أو حذفه نهائياً في أي وقت من داخل التطبيق عبر <strong>الإعدادات ← الحساب ← حذف الحساب</strong>. يُخفى ملفك فوراً وتُحذف جميع البيانات نهائياً بعد 30 يوماً (يمكن التراجع خلال المهلة بتسجيل الدخول).</p>
+        <h2>7. الاحتفاظ بالبيانات وحذف الحساب (آلية الـ 30 يوماً)</h2>
+        <p>يمكنك حذف حسابك في أي وقت عبر <strong>الإعدادات ← الحساب ← حذف الحساب</strong>. تمر عملية الحذف بمرحلتين واضحتين:</p>
+        <ul>
+          <li><strong>خلال مهلة 30 يوماً (قابل للاسترجاع):</strong> يُسجَّل خروجك فوراً ويُخفى ملفك الشخصي عن الآخرين (يظهر كـ «مستخدم غير متاح») ويُزال من الاستكشاف والخريطة. نحتفظ ببيانات الحساب مؤقتاً خلال هذه المهلة فقط لتمكينك من إلغاء الحذف بمجرد تسجيل الدخول مجدداً.</li>
+          <li><strong>بعد انقضاء 30 يوماً (حذف نهائي):</strong> يُحذف ملفك الشخصي وبيانات الدخول والوسائط والقصص والإعدادات الشخصية نهائياً من أنظمتنا النشطة ولا يمكن استرجاعها. قد يُحتفظ فقط بحد أدنى من سجلات الأمان ومنع إساءة الاستخدام غير القابلة للتعريف الشخصي أو النسخ الاحتياطية المؤقتة إلى حين انتهاء مدتها تلقائياً، وذلك وفق ما تقتضيه القوانين وحماية المجتمع.</li>
+        </ul>
       </section>
 
-      <section class="card"><h2>7. خصوصية القُصّر وحماية الأطفال</h2><p>تطبيق Ur Chat غير مخصّص للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي بيانات شخصية من الأطفال دون هذا السن. إذا تم إبلاغنا بوجود حساب مخالف، سنتخذ إجراءً فورياً لإزالته.</p></section>
+      <section class="card"><h2>8. خصوصية القُصّر والتحديثات</h2><p>تطبيق Ur Chat غير مخصّص للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي بيانات شخصية منهم. قد نحدّث هذه السياسة عند تطوير الميزات أو لتلبية المتطلبات القانونية للمتاجر العالمية.</p></section>
 
       <div class="contact">
         <strong>التواصل الرسمي لطلبات الخصوصية والبيانات</strong><br />
@@ -115,59 +128,72 @@
       <div class="summary">
         <div class="pill"><strong>E2EE Messaging</strong><span>Private chats encrypted end-to-end</span></div>
         <div class="pill"><strong>No Data Selling</strong><span>No ad networks or trackers</span></div>
-        <div class="pill"><strong>Self-Serve Deletion</strong><span>Delete your account in-app anytime</span></div>
-        <div class="pill"><strong>Minimal Permissions</strong><span>Only requested when needed</span></div>
+        <div class="pill"><strong>2-Stage Deletion</strong><span>30-day recovery, then permanent erase</span></div>
+        <div class="pill"><strong>Fuzzed Map Pins</strong><span>~220m offset &amp; instant hide toggle</span></div>
       </div>
 
-      <section class="card"><h2>1. Overview &amp; Scope</h2><p><strong>AlphaX Project</strong> ("we", "our", "us") is committed to protecting your privacy and personal data when using <strong>Ur Chat</strong> (the "Service"). This Privacy Policy transparently describes what information we process, why device permissions are requested, how data is secured, and how you can exercise full control over your account.</p></section>
+      <section class="card"><h2>1. Overview &amp; Scope</h2><p><strong>AlphaX Project</strong> ("we", "our", "us") publishes this Privacy Policy to explain how information is collected, used, protected, and deleted when you use <strong>Ur Chat</strong> (the "Service"). It governs your personal data, device permissions, and privacy controls.</p></section>
 
       <section class="card">
         <h2>2. Information We Collect (Data Minimization)</h2>
         <ul>
           <li><strong>Account Information:</strong> Display name, unique username, email address, and optional profile photo.</li>
           <li><strong>Communications Content:</strong> End-to-end encrypted direct messages, public room messages, stories, and media you choose to share.</li>
-          <li><strong>Technical &amp; Safety Signals:</strong> Push notification token (FCM) for message/call delivery, and report/block records used solely for community safety.</li>
+          <li><strong>Safety &amp; Technical Signals:</strong> Push notification token (FCM) for message/call delivery, and report/block records used solely for community safety.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>3. Permissions Breakdown &amp; Purpose</h2>
+        <h2>3. Location Data (What Is Sent &amp; What Others See)</h2>
+        <p>Location access is entirely optional and is used only when you grant permission and use Nearby discovery, the live map, or chat location sharing:</p>
         <ul>
-          <li><strong>Camera (CAMERA):</strong> To capture photos for stories, update your avatar, and place video calls.</li>
-          <li><strong>Microphone (RECORD_AUDIO):</strong> To record voice notes and participate in voice and video calls.</li>
-          <li><strong>Photos &amp; Media:</strong> To select images or videos from your gallery to share in chats or stories.</li>
-          <li><strong>Approximate Location (ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION):</strong> Completely optional; used only for Nearby discovery and the live map with privacy-fuzzed coordinates. You can hide your location anytime in Privacy Settings.</li>
-          <li><strong>Notifications (POST_NOTIFICATIONS):</strong> To alert you about new messages, incoming calls, and replies.</li>
+          <li><strong>Permissions:</strong> <code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code>.</li>
+          <li><strong>What is sent to our servers:</strong> Your coordinates are sent when you enable these features to calculate distance and display nearby users.</li>
+          <li><strong>What other users see:</strong> Only an approximate distance and a privacy-fuzzed pin on the live map (offset by roughly 220 meters) — never your exact street address or raw GPS coordinates. You can hide yourself from Nearby and the live map anytime in Privacy Settings.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Device Permissions &amp; Version 1.0.9 Update</h2>
+        <ul>
+          <li><strong>Camera (CAMERA):</strong> Video calls, stories, and updating your profile photo.</li>
+          <li><strong>Microphone (RECORD_AUDIO):</strong> Voice notes and voice/video calls.</li>
+          <li><strong>Photos &amp; Media:</strong> Selecting images or videos to share in chats or stories.</li>
+          <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Alerts for new messages and incoming calls.</li>
           <li><strong>Biometrics (USE_BIOMETRIC):</strong> Optional local app lock only; biometric templates never leave your device.</li>
-          <li><strong>Network Access (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> Required to connect securely to messaging and calling services.</li>
+          <li><strong>Network (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE):</strong> Connecting securely to the Service.</li>
         </ul>
-        <div class="note">Ur Chat does NOT request Bluetooth, screen capture, phone state, battery optimization exemption, or unknown-app installation permissions.</div>
+        <div class="note">Version notice: Starting in version <strong>1.0.9</strong>, Ur Chat explicitly removes Bluetooth (BLUETOOTH, BLUETOOTH_CONNECT), Phone State (READ_PHONE_STATE), Screen Capture (FOREGROUND_SERVICE_MEDIA_PROJECTION), Battery Optimization Exemption, and Unknown-App Install permissions from the app manifest. Earlier pre-1.0.9 builds may have included some of these permissions via bundled third-party SDK defaults.</div>
       </section>
 
       <section class="card">
-        <h2>4. Encryption &amp; Data Security</h2>
+        <h2>5. End-to-End Encryption &amp; Security</h2>
         <ul>
-          <li>Direct messages are protected with end-to-end encryption (E2EE) using <strong>X25519</strong> and <strong>AES-256-GCM</strong>. Private identity keys stay locally inside your device's hardware-backed keystore (Android Keystore).</li>
-          <li>All data in transit is encrypted via HTTPS / TLS.</li>
+          <li>Direct messages are protected with end-to-end encryption (E2EE) using <strong>X25519</strong> and <strong>AES-256-GCM</strong>. Private identity keys remain locally inside your device's hardware-backed keystore (Android Keystore).</li>
+          <li>All network traffic is enforced over HTTPS / TLS only.</li>
           <li>We never sell, rent, or share your personal data with advertisers or data brokers.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>5. Trusted Infrastructure Providers</h2>
+        <h2>6. Trusted Infrastructure Providers</h2>
         <ul>
-          <li><strong>Supabase:</strong> Authentication, database, and encrypted media storage.</li>
-          <li><strong>Firebase Cloud Messaging (Google):</strong> Real-time push notification delivery.</li>
-          <li><strong>Agora:</strong> Low-latency voice and video calling.</li>
+          <li><strong>Supabase:</strong> Authentication, database, and media storage.</li>
+          <li><strong>Firebase Cloud Messaging (Google):</strong> Push notification delivery.</li>
+          <li><strong>Agora:</strong> Real-time voice and video calling.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>6. Data Retention, User Rights &amp; Account Deletion</h2>
-        <p>We retain your account data only while your account remains active. In alignment with global privacy standards (including GDPR), you may update your profile, freeze, or permanently delete your account anytime directly via <strong>Settings → Account → Delete Account</strong>. Upon request, your profile is hidden immediately and permanently erased after 30 days (sign back in within 30 days to cancel).</p>
+        <h2>7. Data Retention &amp; Account Deletion (30-Day Process)</h2>
+        <p>You may delete your account anytime via <strong>Settings → Account → Delete Account</strong>. Deletion follows two clear stages:</p>
+        <ul>
+          <li><strong>30-day grace period (recoverable):</strong> You are signed out immediately, your profile is hidden from others (shown as "User Unavailable"), and you are removed from Nearby and the map. Your account data is temporarily retained solely so you can cancel deletion by signing back in within 30 days.</li>
+          <li><strong>After 30 days (permanent deletion):</strong> Your profile, account credentials, stored media, avatar, stories, and personal settings are permanently deleted from our active systems and cannot be recovered. Only minimal non-identifying safety/abuse-prevention records or short-lived automated backups may remain until their scheduled expiration, where required by law or platform safety.</li>
+        </ul>
       </section>
 
-      <section class="card"><h2>7. Children's Privacy</h2><p>Ur Chat is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13 and will promptly remove any such account upon notification.</p></section>
+      <section class="card"><h2>8. Children's Privacy &amp; Updates</h2><p>Ur Chat is not directed to children under 13, and we do not knowingly collect personal information from them. We may update this Privacy Policy as features evolve or to satisfy legal and app store requirements.</p></section>
 
       <div class="contact">
         <strong>Official Privacy &amp; Data Requests</strong><br />
